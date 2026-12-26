@@ -13,15 +13,15 @@ Recent accepted patches: merged pull requests and directly applied commits verif
 <!-- open-source-prs:start -->
 <p>
 <img alt="accepted patches: 20" src="https://img.shields.io/badge/accepted%20patches-20-238636?style=for-the-badge&labelColor=0d1117">
-<img alt="upstream repos: 2" src="https://img.shields.io/badge/upstream%20repos-2-0969da?style=for-the-badge&labelColor=0d1117">
-<img alt="latest accepted: Dec 22, 2026" src="https://img.shields.io/badge/latest%20accepted-Dec%2022%2C%202026-f97316?style=for-the-badge&labelColor=0d1117">
+<img alt="upstream repos: 1" src="https://img.shields.io/badge/upstream%20repos-1-0969da?style=for-the-badge&labelColor=0d1117">
+<img alt="latest accepted: Dec 26, 2026" src="https://img.shields.io/badge/latest%20accepted-Dec%2026%2C%202026-f97316?style=for-the-badge&labelColor=0d1117">
 </p>
 
 <table>
 <tr>
-<td width="33%" valign="top"><strong>Newest accepted patch</strong><br><a href="https://github.com/symfony/symfony/pull/68232">#68232 [Yaml] Parse nested blocks in a single pass</a><br><sub><code>symfony/symfony</code> - Dec 22, 2026</sub></td>
-<td width="33%" valign="top"><strong>Most represented upstream</strong><br><code>symfony/symfony</code><br><sub>17 accepted patches in this view</sub></td>
-<td width="33%" valign="top"><strong>Acceptance window</strong><br>Dec 12, 2026 to Dec 22, 2026<br><sub>Newest first, upstream-only</sub></td>
+<td width="33%" valign="top"><strong>Newest accepted patch</strong><br><a href="https://github.com/symfony/symfony/pull/70272">#70272 [JsonPath] Do not treat wildcard selector as literal `*` key when reducing streams</a><br><sub><code>symfony/symfony</code> - Dec 26, 2026</sub></td>
+<td width="33%" valign="top"><strong>Most represented upstream</strong><br><code>symfony/symfony</code><br><sub>20 accepted patches in this view</sub></td>
+<td width="33%" valign="top"><strong>Acceptance window</strong><br>Dec 14, 2026 to Dec 26, 2026<br><sub>Newest first, upstream-only</sub></td>
 </tr>
 </table>
 
@@ -29,44 +29,44 @@ Recent accepted patches: merged pull requests and directly applied commits verif
 
 <table>
 <tr>
-<td width="50%" valign="top"><strong>01. <a href="https://github.com/symfony/symfony/pull/68232">#68232 [Yaml] Parse nested blocks in a single pass</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 22, 2026</sub></td>
-<td width="50%" valign="top"><strong>02. <a href="https://github.com/symfony/symfony/pull/69850">#69850 [ExpressionLanguage] Avoid invalid or superglobal assignments in CompiledExpressionLanguage</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 22, 2026</sub></td>
+<td width="50%" valign="top"><strong>01. <a href="https://github.com/symfony/symfony/pull/70272">#70272 [JsonPath] Do not treat wildcard selector as literal `*` key when reducing streams</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 26, 2026</sub></td>
+<td width="50%" valign="top"><strong>02. <a href="https://github.com/symfony/symfony/pull/70274">#70274 [Validator] Fix wrong and missing error names</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 26, 2026</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>03. <a href="https://github.com/symfony/symfony/pull/69848">#69848 [Dotenv] Do not re-expand values from previously loaded vars</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 22, 2026</sub></td>
-<td width="50%" valign="top"><strong>04. <a href="https://github.com/symfony/symfony/pull/69849">#69849 [JsonPath] Allow True, False and Null shorthand member names in filters</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 22, 2026</sub></td>
+<td width="50%" valign="top"><strong>03. <a href="https://github.com/symfony/symfony/pull/70273">#70273 [JsonStreamer] Fix reading a bare `object` type in a nullable or union type</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 26, 2026</sub></td>
+<td width="50%" valign="top"><strong>04. <a href="https://github.com/symfony/symfony/pull/70271">#70271 [RateLimiter] Avoid floating-point rounding overflow in `SlidingWindow::getHitCount()`</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 26, 2026</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>05. <a href="https://github.com/symfony/symfony/pull/69847">#69847 [Dotenv] Handle 3+ consecutive backslashes before double quotes</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 22, 2026</sub></td>
-<td width="50%" valign="top"><strong>06. <a href="https://github.com/symfony/symfony/pull/69846">#69846 [ExpressionLanguage] Reject multi-word operators as property and method names</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 22, 2026</sub></td>
+<td width="50%" valign="top"><strong>05. <a href="https://github.com/symfony/symfony/pull/70270">#70270 [Scheduler] Check `until` bound when `PeriodicalTrigger` next run falls before `from`</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 26, 2026</sub></td>
+<td width="50%" valign="top"><strong>06. <a href="https://github.com/symfony/symfony/pull/70269">#70269 [Validator] Use resolved filename charset in `FileValidator`</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 26, 2026</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>07. <a href="https://github.com/symfony/symfony/pull/69845">#69845 [Workflow] Detect BackedEnum type on optional setter parameter in MethodMarkingStore</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 21, 2026</sub></td>
-<td width="50%" valign="top"><strong>08. <a href="https://github.com/symfony/symfony/pull/69844">#69844 [Workflow] Keep checking same-named transitions in buildTransitionBlockerList()</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 21, 2026</sub></td>
+<td width="50%" valign="top"><strong>07. <a href="https://github.com/symfony/symfony/pull/68232">#68232 [Yaml] Parse nested blocks in a single pass</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 22, 2026</sub></td>
+<td width="50%" valign="top"><strong>08. <a href="https://github.com/symfony/symfony/pull/69850">#69850 [ExpressionLanguage] Avoid invalid or superglobal assignments in CompiledExpressionLanguage</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 22, 2026</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>09. <a href="https://github.com/symfony/symfony/pull/69457">#69457 [JsonPath] Validate escape sequences and surrogate pairs during tokenization</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 15, 2026</sub></td>
-<td width="50%" valign="top"><strong>10. <a href="https://github.com/symfony/symfony/pull/69456">#69456 [HttpKernel] Reset CSP nonces in DumpDataCollector::reset()</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 15, 2026</sub></td>
+<td width="50%" valign="top"><strong>09. <a href="https://github.com/symfony/symfony/pull/69848">#69848 [Dotenv] Do not re-expand values from previously loaded vars</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 22, 2026</sub></td>
+<td width="50%" valign="top"><strong>10. <a href="https://github.com/symfony/symfony/pull/69849">#69849 [JsonPath] Allow True, False and Null shorthand member names in filters</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 22, 2026</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>11. <a href="https://github.com/symfony/symfony/pull/69455">#69455 [HttpKernel] Reset cached state in LoggerDataCollector and EventDataCollector</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 15, 2026</sub></td>
-<td width="50%" valign="top"><strong>12. <a href="https://github.com/symfony/symfony/pull/69353">#69353 [Serializer] Reject fractional numeric strings for int-backed enums in BackedEnumNormalizer</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 14, 2026</sub></td>
+<td width="50%" valign="top"><strong>11. <a href="https://github.com/symfony/symfony/pull/69847">#69847 [Dotenv] Handle 3+ consecutive backslashes before double quotes</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 22, 2026</sub></td>
+<td width="50%" valign="top"><strong>12. <a href="https://github.com/symfony/symfony/pull/69846">#69846 [ExpressionLanguage] Reject multi-word operators as property and method names</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 22, 2026</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>13. <a href="https://github.com/symfony/symfony/pull/69352">#69352 [HttpFoundation] Reject non-integer numeric values in ParameterBag::getEnum()</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 14, 2026</sub></td>
-<td width="50%" valign="top"><strong>14. <a href="https://github.com/symfony/symfony/pull/69351">#69351 [HttpKernel] Reject fractional and out-of-range numeric values for int parameters in RequestAttributeValueResolver</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 14, 2026</sub></td>
+<td width="50%" valign="top"><strong>13. <a href="https://github.com/symfony/symfony/pull/69845">#69845 [Workflow] Detect BackedEnum type on optional setter parameter in MethodMarkingStore</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 21, 2026</sub></td>
+<td width="50%" valign="top"><strong>14. <a href="https://github.com/symfony/symfony/pull/69844">#69844 [Workflow] Keep checking same-named transitions in buildTransitionBlockerList()</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 21, 2026</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>15. <a href="https://github.com/symfony/symfony/pull/69355">#69355 [Config] Reject fractional numeric strings for int-backed enums in EnumNode</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 14, 2026</sub></td>
-<td width="50%" valign="top"><strong>16. <a href="https://github.com/symfony/symfony/pull/69354">#69354 [HttpKernel] Handle TypeError and fractional numeric strings for BackedEnum in QueryParameterValueResolver</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 14, 2026</sub></td>
+<td width="50%" valign="top"><strong>15. <a href="https://github.com/symfony/symfony/pull/69457">#69457 [JsonPath] Validate escape sequences and surrogate pairs during tokenization</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 15, 2026</sub></td>
+<td width="50%" valign="top"><strong>16. <a href="https://github.com/symfony/symfony/pull/69456">#69456 [HttpKernel] Reset CSP nonces in DumpDataCollector::reset()</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 15, 2026</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>17. <a href="https://github.com/symfony/symfony/pull/69283">#69283 [Console] Reject fractional and out-of-range numeric strings for int and int-backed enum inputs</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 14, 2026</sub></td>
-<td width="50%" valign="top"><strong>18. <a href="https://github.com/swoole/typephp/pull/207">#207 fix(compiler): reject local closure lowering on existing bindings and compact()</a></strong><br><sub><code>swoole/typephp</code> - merged Dec 12, 2026</sub></td>
+<td width="50%" valign="top"><strong>17. <a href="https://github.com/symfony/symfony/pull/69455">#69455 [HttpKernel] Reset cached state in LoggerDataCollector and EventDataCollector</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 15, 2026</sub></td>
+<td width="50%" valign="top"><strong>18. <a href="https://github.com/symfony/symfony/pull/69353">#69353 [Serializer] Reject fractional numeric strings for int-backed enums in BackedEnumNormalizer</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 14, 2026</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>19. <a href="https://github.com/swoole/typephp/pull/206">#206 fix(compiler): respect lexical scopes and static/global bindings in arrow function captures</a></strong><br><sub><code>swoole/typephp</code> - merged Dec 12, 2026</sub></td>
-<td width="50%" valign="top"><strong>20. <a href="https://github.com/swoole/typephp/pull/205">#205 fix(compiler): emit pending after-statements in arrow function bodies</a></strong><br><sub><code>swoole/typephp</code> - merged Dec 12, 2026</sub></td>
+<td width="50%" valign="top"><strong>19. <a href="https://github.com/symfony/symfony/pull/69352">#69352 [HttpFoundation] Reject non-integer numeric values in ParameterBag::getEnum()</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 14, 2026</sub></td>
+<td width="50%" valign="top"><strong>20. <a href="https://github.com/symfony/symfony/pull/69351">#69351 [HttpKernel] Reject fractional and out-of-range numeric values for int parameters in RequestAttributeValueResolver</a></strong><br><sub><code>symfony/symfony</code> - merged Dec 14, 2026</sub></td>
 </tr>
 </table>
 
@@ -75,6 +75,12 @@ Recent accepted patches: merged pull requests and directly applied commits verif
 
 | Accepted | Upstream | Pull request | Landed as |
 | --- | --- | --- | --- |
+| Dec 26, 2026 | `symfony/symfony` | [#70272 \[JsonPath\] Do not treat wildcard selector as literal `*` key when reducing streams](https://github.com/symfony/symfony/pull/70272) | Merged PR |
+| Dec 26, 2026 | `symfony/symfony` | [#70274 \[Validator\] Fix wrong and missing error names](https://github.com/symfony/symfony/pull/70274) | Merged PR |
+| Dec 26, 2026 | `symfony/symfony` | [#70273 \[JsonStreamer\] Fix reading a bare `object` type in a nullable or union type](https://github.com/symfony/symfony/pull/70273) | Merged PR |
+| Dec 26, 2026 | `symfony/symfony` | [#70271 \[RateLimiter\] Avoid floating-point rounding overflow in `SlidingWindow::getHitCount()`](https://github.com/symfony/symfony/pull/70271) | Merged PR |
+| Dec 26, 2026 | `symfony/symfony` | [#70270 \[Scheduler\] Check `until` bound when `PeriodicalTrigger` next run falls before `from`](https://github.com/symfony/symfony/pull/70270) | Merged PR |
+| Dec 26, 2026 | `symfony/symfony` | [#70269 \[Validator\] Use resolved filename charset in `FileValidator`](https://github.com/symfony/symfony/pull/70269) | Merged PR |
 | Dec 22, 2026 | `symfony/symfony` | [#68232 \[Yaml\] Parse nested blocks in a single pass](https://github.com/symfony/symfony/pull/68232) | Merged PR |
 | Dec 22, 2026 | `symfony/symfony` | [#69850 \[ExpressionLanguage\] Avoid invalid or superglobal assignments in CompiledExpressionLanguage](https://github.com/symfony/symfony/pull/69850) | Merged PR |
 | Dec 22, 2026 | `symfony/symfony` | [#69848 \[Dotenv\] Do not re-expand values from previously loaded vars](https://github.com/symfony/symfony/pull/69848) | Merged PR |
@@ -89,12 +95,6 @@ Recent accepted patches: merged pull requests and directly applied commits verif
 | Dec 14, 2026 | `symfony/symfony` | [#69353 \[Serializer\] Reject fractional numeric strings for int-backed enums in BackedEnumNormalizer](https://github.com/symfony/symfony/pull/69353) | Merged PR |
 | Dec 14, 2026 | `symfony/symfony` | [#69352 \[HttpFoundation\] Reject non-integer numeric values in ParameterBag::getEnum()](https://github.com/symfony/symfony/pull/69352) | Merged PR |
 | Dec 14, 2026 | `symfony/symfony` | [#69351 \[HttpKernel\] Reject fractional and out-of-range numeric values for int parameters in RequestAttributeValueResolver](https://github.com/symfony/symfony/pull/69351) | Merged PR |
-| Dec 14, 2026 | `symfony/symfony` | [#69355 \[Config\] Reject fractional numeric strings for int-backed enums in EnumNode](https://github.com/symfony/symfony/pull/69355) | Merged PR |
-| Dec 14, 2026 | `symfony/symfony` | [#69354 \[HttpKernel\] Handle TypeError and fractional numeric strings for BackedEnum in QueryParameterValueResolver](https://github.com/symfony/symfony/pull/69354) | Merged PR |
-| Dec 14, 2026 | `symfony/symfony` | [#69283 \[Console\] Reject fractional and out-of-range numeric strings for int and int-backed enum inputs](https://github.com/symfony/symfony/pull/69283) | Merged PR |
-| Dec 12, 2026 | `swoole/typephp` | [#207 fix(compiler): reject local closure lowering on existing bindings and compact()](https://github.com/swoole/typephp/pull/207) | Merged PR |
-| Dec 12, 2026 | `swoole/typephp` | [#206 fix(compiler): respect lexical scopes and static/global bindings in arrow function captures](https://github.com/swoole/typephp/pull/206) | Merged PR |
-| Dec 12, 2026 | `swoole/typephp` | [#205 fix(compiler): emit pending after-statements in arrow function bodies](https://github.com/swoole/typephp/pull/205) | Merged PR |
 
 </details>
 <!-- open-source-prs:end -->
